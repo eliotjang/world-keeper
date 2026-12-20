@@ -1,5 +1,7 @@
 // 공유 결과 페이지: 주소에 실린 네 비율(?s=46-55-38-35, 왼쪽 값)과 덧붙임(&n=12)을 화면에 채운다.
 // 값이 없거나 유형과 맞지 않으면 비율 없이 유형 글만 보인다. 주소의 글자를 화면에 그대로 쓰지 않는다
+import { IN_APP, openOut } from "./open.js";
+
 const q = new URLSearchParams(location.search);
 const s = (q.get("s") ?? "").split("-");
 const bars = [...document.querySelectorAll(".abar")];
@@ -17,3 +19,12 @@ if (ok) {
   bars.forEach((b, i) => (b.querySelector("i").style.width = `${Number(s[i])}%`));
 }
 for (const p of document.querySelectorAll(".note")) p.hidden = !(q.get("n") ?? "").includes(p.dataset.n);
+
+// [나도 해 보기]: 메신저 앱 안이면 기본 브라우저로 열어 보고, 안 열리면 원래대로 여기서 연다
+if (IN_APP) {
+  const game = new URL("../", location.origin + location.pathname).href;
+  document.querySelector(".play").addEventListener("click", (e) => {
+    e.preventDefault();
+    openOut(game, () => (location.href = game));
+  });
+}
