@@ -1,6 +1,8 @@
 // 공유 결과 페이지: 주소에 실린 네 비율(?s=46-55-38-35, 왼쪽 값)과 덧붙임(&n=12)을 화면에 채운다.
 // 값이 없거나 유형과 맞지 않으면 비율 없이 유형 글만 보인다. 주소의 글자를 화면에 그대로 쓰지 않는다
-import { IN_APP, openOut } from "./open.js";
+import { autoOut, IN_APP, openOut } from "./open.js";
+
+autoOut();
 
 const q = new URLSearchParams(location.search);
 const s = (q.get("s") ?? "").split("-");
