@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>나는 합리적인 발명가 (AOCS) | 세상지기</title>
+<meta name="description" content="&quot;왜 늘 이렇게 해?&quot;가 입버릇, 감성팔이 절대 안 먹힘. 눌러서 자세한 결과를 보고 나도 해 보세요.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="세상지기">
+<meta property="og:title" content="나는 합리적인 발명가 (AOCS)">
+<meta property="og:description" content="&quot;왜 늘 이렇게 해?&quot;가 입버릇, 감성팔이 절대 안 먹힘. 눌러서 자세한 결과를 보고 나도 해 보세요.">
+<meta property="og:image" content="https://eliotjang.github.io/world-keeper/test/r/og/AOCS.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,">
+<style>
+  * { box-sizing: border-box; }
+  html { background: #10141c; }
+  body { margin: 0; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; align-items: center; color: #3d2814; line-height: 1.5; word-break: keep-all; overflow-wrap: anywhere;
+    font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif; }
+  body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(#10141c55, #10141ccc), url(bg.jpg) center/cover; }
+  main { width: min(860px, 100% - 16px); margin: auto 0; padding: 24px 0 8px; }
+  .sheet { border: solid transparent; border-image: url(panel.webp) 104 100 108 100 fill / var(--b) / 0 stretch; border-width: var(--b); --b: 60px 58px 62px 58px; text-align: center; filter: drop-shadow(0 10px 18px #0006); }
+  .in { margin: 0; }
+  .hd { margin: 0; font-size: 20px; font-weight: 800; color: #7a5530; }
+  h1 { margin: 0; font-size: clamp(34px, 8vw, 58px); font-weight: 900; line-height: 1.2; color: #c9621f; }
+  .code { display: flex; justify-content: center; gap: 8px; margin: 8px 0 2px; }
+  .code b { display: grid; place-items: center; width: 46px; height: 52px; border-radius: 9px; font-size: 32px; font-weight: 900; color: #ffe2a0; background: linear-gradient(#5a3a1a, #3d2814); box-shadow: inset 0 0 0 2px #d9962a, 0 3px 0 #2a1a0c; }
+  .divider { height: 26px; margin: 8px auto 10px; width: 78%; background: url(divider.webp) center/100% 100% no-repeat; }
+  ul { margin: 0; padding: 0; list-style: none; text-align: left; }
+  li { position: relative; margin: 7px 0; padding-left: 32px; font-size: 20px; font-weight: 600; }
+  li::before { content: ""; position: absolute; left: 0; top: 4px; width: 22px; height: 22px; background: url(slot_on.webp) center/contain no-repeat; }
+  .bars { display: grid; gap: 10px; margin: 18px 0 0; }
+  .bars[hidden], .note[hidden] { display: none; }
+  .abar { display: grid; grid-template-columns: 6.2em minmax(0, 1fr) 6.2em; align-items: center; gap: 10px; font-size: 18px; font-weight: 800; white-space: nowrap; }
+  .l { text-align: right; } .r { text-align: left; }
+  .abar b { color: #7a5530; }
+  .hi-l .r, .hi-r .l { opacity: .5; font-weight: 700; }
+  .hi-l .l b, .hi-r .r b { color: #c9621f; font-size: 1.2em; }
+  .track { display: block; height: 18px; border-radius: 9px; background: #ead5b0; box-shadow: inset 0 1px 3px #0003; overflow: hidden; }
+  .track i { display: block; width: 50%; height: 100%; background: #ead5b0; box-shadow: 2px 0 0 #fff8e8; transition: width .9s ease-out; }
+  .hi-l .track i, .hi-r .track { background: linear-gradient(#f2a65a, #c9621f); }
+  .note { margin: 12px 0 0; font-size: 18px; font-weight: 800; color: #c9621f; }
+  .ask { margin: 14px auto 6px; max-width: 40em; padding: 0 8px; text-align: center; font-size: 16px; color: #fff2d8; text-shadow: 0 1px 3px #000; }
+  .ask strong { display: block; font-size: 21px; }
+  footer { position: sticky; bottom: 0; width: 100%; padding: 8px 16px 10px; text-align: center; background: #10141ce6; }
+  .play { display: inline-grid; place-items: center; width: min(420px, 100%); min-height: 72px; padding: 0 12px 5px; border: solid transparent; border-image: url(button.webp) 52 40 36 40 fill / 18px 16px 14px 16px; border-width: 8px 16px;
+    color: #fffbe9; font-size: 27px; font-weight: 900; text-decoration: none; text-shadow: 0 2px 0 #1d5a49; }
+  .play:hover { filter: brightness(1.08); } .play:focus-visible { outline: 3px solid #ffd98a; }
+  @media (min-width: 561px) and (max-height: 860px) {
+    main { width: min(760px, 100% - 16px); padding-top: 6px; } .sheet { --b: 42px 46px 44px 46px; } h1 { font-size: 46px; } .hd { font-size: 17px; }
+    .code { margin-top: 4px; } .code b { width: 38px; height: 42px; font-size: 26px; } .divider { height: 20px; margin: 5px auto 4px; }
+    li { margin: 2px 0; font-size: 18px; } li::before { width: 20px; height: 20px; top: 3px; } .bars { margin-top: 8px; gap: 3px; } .abar { font-size: 16px; }
+  }
+  @media (max-width: 560px) {
+    main { padding-top: 10px; } .sheet { --b: 40px 34px 42px 34px; }
+    li { font-size: 17px; margin: 6px 0; padding-left: 27px; } li::before { width: 19px; height: 19px; top: 3px; }
+    .abar { grid-template-columns: 5.3em minmax(0, 1fr) 5.3em; font-size: 15px; gap: 7px; } .hd { font-size: 17px; } .note { font-size: 16px; }
+    .ask { font-size: 14px; } .ask strong { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+<main><div class="sheet"><div class="in">
+<p class="hd">이 링크를 보낸 사람은</p>
+<h1>합리적인 발명가</h1>
+<div class="code"><b>A</b><b>O</b><b>C</b><b>S</b></div>
+<div class="divider"></div>
+<ul><li>&quot;왜 늘 이렇게 해?&quot;가 입버릇</li><li>감성팔이 절대 안 먹힘</li><li>혼자 궁리하는 시간이 꼭 필요함</li><li>만든 건 아낌없이 나눠 주지만 사용법은 지켜야 함</li><li>더 나은 방법을 찾으면 규칙으로 적어 집집마다 돌렸음</li><li>세상은 똑똑해졌지만, 새 규칙을 다 못 외운 사람은 한동안 헤맸음</li></ul>
+<div class="bars" hidden><div class="abar" data-side="r"><span class="l">함께 <b></b></span><span class="track"><i></i></span><span class="r"><b></b> 홀로</span></div><div class="abar" data-side="l"><span class="l">질서 <b></b></span><span class="track"><i></i></span><span class="r"><b></b> 자유</span></div><div class="abar" data-side="r"><span class="l">지킴 <b></b></span><span class="track"><i></i></span><span class="r"><b></b> 바꿈</span></div><div class="abar" data-side="r"><span class="l">모음 <b></b></span><span class="track"><i></i></span><span class="r"><b></b> 나눔</span></div></div>
+<p class="note" data-n="1" hidden>스스로의 길. 이 사람은 아무도 권하지 않은 길을 자주 냈다. 사람들은 그 길을 기억했다.</p><p class="note" data-n="2" hidden>흔들린 세상. 이 사람은 자주 말을 뒤집었다. 사람들은 어느 말을 믿어야 할지 몰랐다.</p>
+</div></div>
+<p class="ask"><strong>당신은 어떤 세상지기일까요?</strong>16번 고르면 16가지 유형 중 내 유형이 나옵니다.</p></main>
+<footer><a class="play" href="../">나도 해 보기</a></footer>
+<script type="module" src="result.js"></script>
+</body>
+</html>
